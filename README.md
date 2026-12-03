@@ -123,11 +123,13 @@ endings, final newline and trailing whitespace with editorconfig-checker
 (`checks.text`), [atom-data-formats][atom-data-formats] lints the YAML, JSON and
 TOML files with yamllint, biome and taplo and the metadata of Renovate with
 check-jsonschema (`checks.data-formats`), nixfmt, shfmt, prettier and taplo
-check the formatting through treefmt (`checks.treefmt`), and
+check the formatting through treefmt (`checks.treefmt`),
 [atom-workflows][atom-workflows] lints the workflows with actionlint and zizmor
-(`checks.workflows`). The tests use the harness of `internal/testing` of
-lib-actions at the commit that `test.yaml` pins: `checks.unit` fetches it, and a
-local run of `tests/run.sh` fetches it once into
+(`checks.workflows`), and [atom-workspace][atom-workspace] checks that no
+forbidden tool configuration files are committed
+(`checks.workspace-tool-configs`, [FY-0044][fy-0044]). The tests use the harness
+of `internal/testing` of lib-actions at the commit that `test.yaml` pins:
+`checks.unit` fetches it, and a local run of `tests/run.sh` fetches it once into
 `~/.cache/flakeyard/lib-actions`. The suites in `tests/unit/workflows` have one
 file per workflow, run on `workflow.sh` of `internal/testing` and share the
 helpers in `tests/lib`; `tests/unit/workflows/scorecard.sh` checks that the
@@ -194,3 +196,5 @@ yet. Until they are:
   https://github.com/flakeyard/decisions/blob/main/docs/adr/records/0012-develop-in-container.md
 [fy-0042]:
   https://github.com/flakeyard/decisions/blob/main/docs/adr/records/0042-set-up-the-dev-container-with-one-command-and-keep-worktrees-inside-it.md
+[fy-0044]:
+  https://github.com/flakeyard/decisions/blob/main/docs/adr/records/0044-forbid-tool-configs-in-atom-workspace.md
