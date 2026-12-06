@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.5](https://github.com/flakeyard/workflow-scorecard/compare/v0.1.4...v0.1.5) (2026-12-03)
+
+
+### Bug Fixes
+
+* **deps:** update github/codeql-action action to v4.39.5 ([#104](https://github.com/flakeyard/workflow-scorecard/issues/104)) ([2daa005](https://github.com/flakeyard/workflow-scorecard/commit/2daa0054ad318311d0d2773c6bf2075ce037e227))
+
 ## [0.1.4](https://github.com/flakeyard/workflow-scorecard/compare/v0.1.3...v0.1.4) (2026-11-24)
 
 
